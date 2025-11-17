@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: $font-main;
+    color: $color-text;
+}
+
+
+
+
+
+.navbar{
+    width: 100%;
+    display: flex;
+    padding: 1rem 2rem;
+    justify-content: space-between;
+
+    .container {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;   
+        align-items: center;
+    }
+
+    .navbar-left{
+        display: flex;
+        gap: 1rem;        
+    }
+    
+      header{
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: $color-dark;
+      }
+
+
+      img{
+        width: 40px;
+        height: 40px;
+        border-radius: 20px;
+        background-color: transparent;
+      }
+
+    .menu{
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+
+       a{
+        text-decoration: none;
+        color: $color-text;
+        font-weight: 500;
+        font-style: $font-main;
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+         
+
+        &:hover{
+            color: $color-primary;
+        }
+       }
+    }
+    .navbar-right{
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    .btn-outline {
+        padding: 10px 20px;
+        border: 1px solid #3b82f6;
+        border-radius: 8px;
+        color: #3b82f6;
+      }
+      .btn-primary {
+        padding: 10px 22px;
+        background: #3b82f6;
+        border-radius: 8px;
+        color: white;
+      }
+    }
+
+    @media (max-width: 768px) {
+        .navbar {
+            padding: 1rem;
+    
+            .container {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 1rem;
+            }
+    
+            .navbar-left {
+                display: flex;
+                justify-content: space-between;  
+                width: 100%;
+            }
+    
+            .menu {
+                flex-direction: column;
+                align-items: flex-start;
+                width: 100%;
+                gap: 1rem;
+            }
+    
+            .navbar-right {
+                width: 100%;
+                display: flex;
+                justify-content: flex-end;   
+                gap: 0.8rem;
+            }
+        }
+    }
+    
